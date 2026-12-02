@@ -166822,6 +166822,11 @@
       "first_seen_at": "2026-09-16T18:08:37.792726+00:00",
       "job_id": "891eaf9f-3133-4a7a-a030-9b866b36206e"
     },
+    "8f6410d630ade21128be3e00e5fc111f304b3651a01eed614604cb51214c8382": {
+      "company": "Amazon",
+      "first_seen_at": "2026-12-02T12:51:10.982201+00:00",
+      "job_id": "e518683d-8ea6-4d47-abec-9f12abd8cef4"
+    },
     "8f661b6f850d8e21d09d41ed3bdcc1e695e33273df89fb45dc5ba38413d1a71d": {
       "company": "Amazon",
       "first_seen_at": "2026-09-08T21:52:48.568572+00:00",
@@ -297294,8 +297299,8 @@
         "8411290",
         "8349111"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:43:10.179007+00:00",
-      "last_successful_scan": "2026-12-02T12:43:10.179007+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:38.332393+00:00",
+      "last_successful_scan": "2026-12-02T12:52:38.332393+00:00"
     },
     "amazon": {
       "consecutive_failures": 0,
@@ -297305,6 +297310,7 @@
       "last_failure_at": "2026-10-08T16:48:32.100020+00:00",
       "last_successful_job_count": 10000,
       "last_successful_job_ids": [
+        "e518683d-8ea6-4d47-abec-9f12abd8cef4",
         "503d7e9d-fc9a-42df-b3e5-bca1ab7df486",
         "b8efa26d-3b3b-4b20-99fe-82f794cdfc00",
         "e80de647-773f-4949-b471-5c3c82bb710d",
@@ -299556,7 +299562,6 @@
         "e6f94432-7786-4721-a6b7-5f2a2b896d5a",
         "bde745ee-89dd-4aa8-9b59-98746715a96c",
         "0791be44-530c-4f0e-9cd4-ffc43a559875",
-        "262288c1-b666-4ab5-ac7c-11e374290a3d",
         "b769821d-bfc0-4f24-addd-c25c12a71359",
         "4bc23938-d598-469b-ae97-503ab85395ab",
         "b90d5865-b0e5-424a-bfa3-2d1c77f19133",
@@ -302362,7 +302367,6 @@
         "8020b707-1b4e-480e-a0e0-0126ab62f526",
         "52bf9b93-e15f-433a-b839-09ed4ffa146f",
         "0a79246c-0f87-416e-bd8b-e58185280ffb",
-        "c5f943d5-a69d-40dd-94d1-e1b025924013",
         "d56e6d6b-93fe-4d5e-9995-c81e7d514330",
         "5a465e21-4f99-41ab-8522-84cfdfd5c89c",
         "84b28072-b3a0-49fd-8543-c3c579235f50",
@@ -302450,7 +302454,6 @@
         "f1d9a82a-d737-4d19-b821-c3e7ccce0a04",
         "fe9df0fd-8aac-404e-b90b-48800886b33b",
         "7610cb07-84e5-418f-a9f5-2bb773a289e1",
-        "bc7bce19-f8fe-4c3f-b0da-0967d2f09706",
         "227eda16-186e-46e5-bc3c-9e4f965cd263",
         "1da2b307-4f8d-402b-ab01-c7d5f1b1b590",
         "f95a1ec7-3171-44d6-96f1-5aeffe293a4e",
@@ -302577,9 +302580,7 @@
         "c9111e2e-c88a-4e31-8bc4-d9273bd4389f",
         "e2452794-8b03-4ca2-90e9-1a0a7b460444",
         "a0b4829d-c7f4-4247-be97-141f07d4b1ea",
-        "c11e50ee-5826-49c9-a3cd-b3c2705d2a97",
         "bc3164a1-9ed2-4912-904d-6ea29b84e36b",
-        "e522e884-07b2-4012-9642-6b8d4ada0b70",
         "d05e2e40-c87a-4549-acde-0197c7c04ca1",
         "3bf28e29-34c3-4175-bd64-acb1f90c96de",
         "735b9ad3-5f51-41a3-98b3-f483559d08ec",
@@ -304009,7 +304010,6 @@
         "8fff8d78-6090-4870-8ba0-fc3122edaf52",
         "24e4d755-6c7e-4f13-b2ee-4424ce5dc557",
         "78307d81-100f-471e-9e24-e999135c7d9a",
-        "929d3222-c2f5-4a37-8477-2a26052e284a",
         "f3348753-116c-4140-bc99-56daf08eaa84",
         "74d03d18-7f39-40d2-b6d3-8d539be3449b",
         "2ab4159c-c849-448a-87ae-fc51e3f21c6c",
@@ -307304,10 +307304,15 @@
         "95dae140-05cb-47d6-a350-b9f01139f913",
         "f2b69ff1-970f-4ae7-80a6-fb6d6f24a378",
         "532232df-f231-4052-884c-ff7fd50dc6ea",
-        "ffbbd236-adf6-48f0-9e35-441a027c7398"
+        "ffbbd236-adf6-48f0-9e35-441a027c7398",
+        "7588b901-836c-43e8-af36-085a6b936994",
+        "16c11863-3eee-4604-8cbe-b2478cbd561f",
+        "d037075f-3ad6-488c-ae4b-af4ae9c927c9",
+        "50a9dc60-6bda-4672-b123-04370ec4ac42",
+        "5ef2852d-b49f-4efa-b747-d66a3eb74fbf"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:41:57.153526+00:00",
-      "last_successful_scan": "2026-12-02T12:41:57.153526+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:51:10.981639+00:00",
+      "last_successful_scan": "2026-12-02T12:51:10.981639+00:00"
     },
     "block": {
       "consecutive_failures": 0,
@@ -307495,8 +307500,8 @@
         "5405190008",
         "5446157008"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:42:49.706079+00:00",
-      "last_successful_scan": "2026-12-02T12:42:49.706079+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:16.267107+00:00",
+      "last_successful_scan": "2026-12-02T12:52:16.267107+00:00"
     },
     "bloomberg": {
       "consecutive_failures": 0,
@@ -307504,7 +307509,7 @@
       "last_error_code": "pagination_failure",
       "last_error_message": "Bloomberg scan ended at 301 of 302 advertised jobs",
       "last_failure_at": "2026-12-01T15:14:10.586530+00:00",
-      "last_successful_job_count": 297,
+      "last_successful_job_count": 296,
       "last_successful_job_ids": [
         "46393",
         "46392",
@@ -307735,7 +307740,6 @@
         "21149",
         "21041",
         "21108",
-        "21071",
         "21047",
         "21023",
         "20990",
@@ -307804,8 +307808,8 @@
         "13711",
         "12444"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:42:43.642961+00:00",
-      "last_successful_scan": "2026-12-02T12:42:43.642961+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:08.826827+00:00",
+      "last_successful_scan": "2026-12-02T12:52:08.826827+00:00"
     },
     "coinbase": {
       "consecutive_failures": 0,
@@ -308073,8 +308077,8 @@
         "8072054",
         "8177619"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:42:50.271502+00:00",
-      "last_successful_scan": "2026-12-02T12:42:50.271502+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:16.823081+00:00",
+      "last_successful_scan": "2026-12-02T12:52:16.823081+00:00"
     },
     "databricks": {
       "consecutive_failures": 0,
@@ -308966,8 +308970,8 @@
         "8884751002",
         "8943772002"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:43:09.666502+00:00",
-      "last_successful_scan": "2026-12-02T12:43:09.666502+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:37.891013+00:00",
+      "last_successful_scan": "2026-12-02T12:52:37.891013+00:00"
     },
     "datadog": {
       "consecutive_failures": 0,
@@ -309362,8 +309366,8 @@
         "8346246",
         "8243782"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:42:48.052547+00:00",
-      "last_successful_scan": "2026-12-02T12:42:48.052547+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:14.792719+00:00",
+      "last_successful_scan": "2026-12-02T12:52:14.792719+00:00"
     },
     "intuit": {
       "consecutive_failures": 0,
@@ -309964,8 +309968,8 @@
         "96609810480",
         "87520644400"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:43:05.633596+00:00",
-      "last_successful_scan": "2026-12-02T12:43:05.633596+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:33.741027+00:00",
+      "last_successful_scan": "2026-12-02T12:52:33.741027+00:00"
     },
     "meta": {
       "consecutive_failures": 0,
@@ -311398,17 +311402,17 @@
         "2133495827507055",
         "26024270537191968"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:43:07.714840+00:00",
-      "last_successful_scan": "2026-12-02T12:43:07.714840+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:36.176058+00:00",
+      "last_successful_scan": "2026-12-02T12:52:36.176058+00:00"
     },
     "microsoft": {
       "consecutive_failures": 0,
-      "consecutive_reconciliation_failures": 1,
+      "consecutive_reconciliation_failures": 2,
       "last_error_code": "rate_limited",
       "last_error_message": "429 from https://apply.careers.microsoft.com/api/pcsx/search",
       "last_failure_at": "2026-11-14T19:52:08.872760+00:00",
-      "last_reconciliation_error": "Microsoft offset boundary shifted between start=0 and start=8",
-      "last_reconciliation_failure_at": "2026-12-02T12:42:47.152661+00:00",
+      "last_reconciliation_error": "Microsoft advertised total changed from 2062 to 2065 at start=16",
+      "last_reconciliation_failure_at": "2026-12-02T12:52:13.950352+00:00",
       "last_successful_job_count": 2062,
       "last_successful_job_ids": [
         "1970393557108910",
@@ -313480,12 +313484,12 @@
     },
     "netflix": {
       "consecutive_failures": 0,
-      "consecutive_reconciliation_failures": 3,
+      "consecutive_reconciliation_failures": 4,
       "last_error_code": "upstream_failure",
       "last_error_message": "HTTP 503 from https://explore.jobs.netflix.net/api/apply/v2/jobs",
       "last_failure_at": "2026-10-01T22:12:09.939816+00:00",
-      "last_reconciliation_error": "Netflix offset boundary shifted between start=160 and start=168",
-      "last_reconciliation_failure_at": "2026-12-02T12:43:17.520159+00:00",
+      "last_reconciliation_error": "Netflix offset boundary shifted between start=0 and start=8",
+      "last_reconciliation_failure_at": "2026-12-02T12:52:41.209808+00:00",
       "last_successful_job_count": 456,
       "last_successful_job_ids": [
         "790298014263",
@@ -314135,8 +314139,8 @@
         "d7679f6b-c58b-40e6-8a0c-18f47808f7e7",
         "91f1c46f-c6f3-4b3d-877a-16067ac0487f"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:43:17.938977+00:00",
-      "last_successful_scan": "2026-12-02T12:43:17.938977+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:41.635424+00:00",
+      "last_successful_scan": "2026-12-02T12:52:41.635424+00:00"
     },
     "ramp": {
       "consecutive_failures": 0,
@@ -314325,8 +314329,8 @@
         "ed41c87a-f944-447c-b1aa-7d8a2c005560",
         "b15a2f20-a84c-4935-ada7-68e615319e33"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:43:18.428789+00:00",
-      "last_successful_scan": "2026-12-02T12:43:18.428789+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:42.143462+00:00",
+      "last_successful_scan": "2026-12-02T12:52:42.143462+00:00"
     },
     "rippling": {
       "consecutive_failures": 0,
@@ -314757,8 +314761,8 @@
         "c8fa1d3a-befb-4fa8-bdc9-712b1c553437",
         "5c1c96bb-6f82-4615-81b4-8fd377b12b1b"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:43:18.771805+00:00",
-      "last_successful_scan": "2026-12-02T12:43:18.771805+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:42.569688+00:00",
+      "last_successful_scan": "2026-12-02T12:52:42.569688+00:00"
     },
     "robinhood": {
       "consecutive_failures": 0,
@@ -314944,8 +314948,8 @@
         "8301728",
         "8177444"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:42:49.180210+00:00",
-      "last_successful_scan": "2026-12-02T12:42:49.180210+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:15.798382+00:00",
+      "last_successful_scan": "2026-12-02T12:52:15.798382+00:00"
     },
     "snowflake": {
       "consecutive_failures": 0,
@@ -315338,8 +315342,8 @@
         "1af751fb-d53e-43b0-a3bc-6fcc4004cafb",
         "6598343f-0096-4ea7-b635-5b06a1c3c37c"
       ],
-      "last_successful_reconciliation": "2026-12-02T12:42:48.718338+00:00",
-      "last_successful_scan": "2026-12-02T12:42:48.718338+00:00"
+      "last_successful_reconciliation": "2026-12-02T12:52:15.400587+00:00",
+      "last_successful_scan": "2026-12-02T12:52:15.400587+00:00"
     }
   },
   "version": 1
